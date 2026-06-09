@@ -1,0 +1,135 @@
+/* RESET & BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #1a1a2e;
+  color: #eee;
+  min-height: 100vh;
+}
+
+/*HEADER */
+header {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #f7c948;
+  letter-spacing: 2px;
+}
+
+header p {
+  color: #aaa;
+  margin-top: 8px;
+}
+
+/* LOADING MESSAGE */
+#loading {
+  text-align: center;
+  padding: 60px;
+  font-size: 1.2rem;
+  color: #f7c948;
+}
+
+/* POKEMON GRID */
+#pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* POKEMON CARD */
+.card {
+  background: #16213e;
+  border-radius: 16px;
+  text-align: center;
+  padding: 20px 10px;
+  border: 1px solid #0f3460;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #f7c948;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+}
+
+.card h3 {
+  text-transform: capitalize;
+  margin: 10px 0 14px;
+  font-size: 1rem;
+  color: #fff;
+}
+
+/*  BUTTON*/
+.btn {
+  background: #f7c948;
+  color: #1a1a2e;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #e5b830;
+}
+
+/* DETAILS PAGE*/
+#details-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #16213e;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  border: 1px solid #0f3460;
+}
+
+#details-container img {
+  width: 160px;
+  height: 160px;
+}
+
+#details-container h2 {
+  font-size: 2rem;
+  text-transform: capitalize;
+  color: #f7c948;
+  margin: 10px 0;
+}
+
+#details-container p {
+  margin: 6px 0;
+  color: #ccc;
+  font-size: 1rem;
+}
+
+#details-container span {
+  display: inline-block;
+  background: #0f3460;
+  padding: 4px 12px;
+  border-radius: 12px;
+  margin: 4px;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+}
+
+#back-btn {
+  margin-top: 24px;
+}
